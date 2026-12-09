@@ -4,7 +4,7 @@
 
 Software Engineer and Computer Engineering graduate from Cairo University. I build modular web platforms, typed SDKs, and production-oriented backend/systems software—with a strong focus on **Rust** systems architecture, clean boundaries, and developer experience.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Samir-1e3a5f?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohamed-samir-1a4387252/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Samir-1e3a5f?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohamedsamir245/)
 [![Email](https://img.shields.io/badge/Email-mohamed.samir.s.salem%40gmail.com-334155?style=flat-square&logo=gmail)](mailto:mohamed.samir.s.salem@gmail.com)
 
 ---
@@ -18,7 +18,7 @@ Software Engineer and Computer Engineering graduate from Cairo University. I bui
 
 ## Featured Projects
 
-### [T3ahd](https://github.com/t3ahd/t3ahd-backend) — Quran Revision & Retention Engine
+### [T3ahd](https://t3ahd.app/) ([Source](https://github.com/t3ahd/t3ahd-backend)) — Quran Revision & Retention Engine
 *Rust (2024 Edition) · Actix-web · SQLx · SQLite · OpenAPI 3.1 · Next.js 16*
 
 - Pure **Hexagonal (Ports & Adapters)** and **DDD** architecture with injectable `Clock` and `EmailSender` ports, strict tenant isolation, and a custom procedural macro (`#[derive(CodedEnum)]`) mapping domain enums cleanly across SQLite and API contracts.
@@ -48,5 +48,5 @@ Software Engineer and Computer Engineering graduate from Cairo University. I bui
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/mohamed-samir-1a4387252](https://www.linkedin.com/in/mohamed-samir-1a4387252/)
+- **LinkedIn:** [linkedin.com/in/mohamedsamir245](https://www.linkedin.com/in/mohamedsamir245/)
 - **Email:** [mohamed.samir.s.salem@gmail.com](mailto:mohamed.samir.s.salem@gmail.com)
